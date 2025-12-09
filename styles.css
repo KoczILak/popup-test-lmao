@@ -21,10 +21,12 @@ body {
 
 #sign {
     color: red;
+    font-weight: bold;
 }
 
 #popupHeading {
     font-size: 20px;
+    font-weight: bold;
     margin: 0;
 }
 
@@ -41,6 +43,7 @@ body {
     padding: 10px 20px;
     border-radius: 5px;
     cursor: pointer;
+    font-weight: bold;
 }
 
 #popupButton:hover {
@@ -61,6 +64,7 @@ body {
     border-radius: 5px;
     cursor: pointer;
     margin-top: 20px;
+    font-weight: bold;
 }
 
 #openPopup:hover {
